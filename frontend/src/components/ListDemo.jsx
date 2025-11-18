@@ -4,15 +4,15 @@ import PersonIcon from "@mui/icons-material/Person";
 export default function ListDemo(){
   return(
       <List sx={{display: "flex"}}>
-        {/* This is where List and Icons are located */}
+        {/* This List component holds multiple ListItems, each with an avatar and text. It arranges them in a horizontal flex layout. */}
             <ListItem sx={{maxWidth: 600}}>
               <ListItemAvatar>
-                    {/* This is the icon, you change the picture of it just like what I did are the second ListItem below.*/}
+                    {/* This Avatar displays the icon image for the ListItem. You can replace the source URL to show a different picture.*/}
                   <Avatar
                     src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQD14s9pMmKdkdwiK0azX6Luu4OwgHNk20Smw&s"
                   />
               </ListItemAvatar>
-              {/* This is where you can put your text beside the Icon. */}
+              {/* ListItemText displays the main text and secondary text beside the avatar. It helps describe the item clearly. */}
               <ListItemText  primary="Frieren" secondary="The Slayer" />
           </ListItem>
           <ListItem>

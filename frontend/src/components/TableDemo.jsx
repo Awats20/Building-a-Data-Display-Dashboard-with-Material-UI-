@@ -23,19 +23,19 @@ export default function TableDemo(){
     };
     
 
-    // this is where we created the table
+    /// This is where we define and render the table component. It wraps the table inside a Paper container for styling.
     return(
         <Paper>
             <TableContainer>
                 <Table>
-                    {/* this is the header of our table located */}
+                    {/* This section defines the header of our table. It contains the column titles for our data. */}
                     <TableHead>
                         <TableRow sx={{bgcolor: "blue.main"}}>
                             <TableCell sx={{}}>Name</TableCell>
                             <TableCell>Role</TableCell>
                         </TableRow>
                     </TableHead>
-                    {/* This is the body or our content of our table located */}
+                    {/* This section defines the body of our table. It displays the rows of data dynamically.*/}
                     <TableBody>
                         {sortedName.slice(page * rowsPerPage, page * rowsPerPage + rowsPerPage).map((row, i) => (
                             <TableRow>
@@ -47,7 +47,7 @@ export default function TableDemo(){
                     </TableBody>
                 </Table>
             </TableContainer>
-            {/* This is where we can turn the page of our table is we customize the number of content */}
+            {/* This component handles pagination for the table. It allows the user to change pages and adjust the number of rows shown. */}
             <TablePagination
               component="div"
               count={row.length}

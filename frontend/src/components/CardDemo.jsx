@@ -4,7 +4,9 @@ import {Card, CardContent, CardMedia, Typography, Button, CardActions} from "@mu
 export default function CardDemo(){
     return(
         <Card  sx={{maxWidth: 500 }}>
-            {/* This is the image section of our Card */}
+            {/* This is the image section of our Card. 
+                It visually represents the item or topic shown in the card. 
+                Including an image helps catch the user’s attention and gives context quickly */}
             <CardMedia
                 component="img"
                 height="250"
@@ -12,7 +14,9 @@ export default function CardDemo(){
                 alt="Sample Product"
             />
             <CardContent>
-                {/* This is where you can put your Title and Description */}
+                {/* This is where you can put your Title and Description. 
+                    It’s the main text area where important information is displayed to the user. 
+                    This section helps explain what the card is about in a readable format. */}
                 <Typography gutterBottom variant="h5">
                     Frieren Beyond Journey's End
                 </Typography>
@@ -21,7 +25,9 @@ export default function CardDemo(){
                 </Typography>
             </CardContent>
             <CardActions sx={{justifyContent: "center"}}>
-                {/* This is a action buttons */}
+                {/*  This is the action buttons section. 
+                    It gives users clear options for interacting with the card. 
+                    Buttons here usually lead to more details or allow sharing the content. */}
                 <Button variant= "contained" size="small" >Share</Button>
                 <Button variant="contained" size="small">Learn more</Button>
             </CardActions>
